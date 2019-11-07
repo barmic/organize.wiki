@@ -1,0 +1,1 @@
+This page define the ubiquitous language of project
